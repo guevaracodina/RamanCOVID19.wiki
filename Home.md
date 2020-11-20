@@ -1,4 +1,5 @@
 Welcome to the RamanCOVID19 wiki!
+
 Figure 1. Pseudo-code:
 ![](https://github.com/guevaracodina/RamanCOVID19/blob/main/figures/Fig1.PNG)
 
